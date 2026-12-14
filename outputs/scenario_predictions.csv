@@ -1,0 +1,3 @@
+,predicted,mean_CI_low,mean_CI_high,student_PI_low,student_PI_high
+"Engaged student (85% att., 16 h, GPA 3.2)",73.18,71.77,74.58,58.25,88.1
+"Struggling student (55% att., 6 h, GPA 2.2)",50.04,48.07,52.02,35.06,65.03

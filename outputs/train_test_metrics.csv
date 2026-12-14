@@ -1,0 +1,3 @@
+model,set,R2,MAE,RMSE
+Linear regression (all pre-registered features),train,0.585,5.396,6.782
+Linear regression (all pre-registered features),test,0.44,7.042,9.127

@@ -1,0 +1,4 @@
+metric,value
+CV AUC mean,0.837
+CV AUC sd,0.062
+test AUC,0.873

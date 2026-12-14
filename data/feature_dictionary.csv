@@ -1,0 +1,21 @@
+column,type,role,reason
+student_id,identifier,excluded,"record identifier, carries no information"
+final_score,outcome,target (regression),weighted module mark = 0.3*assignment + 0.2*midterm + 0.5*final_exam
+passed,outcome,target (classification),derived: final_score >= 50
+final_grade,outcome,excluded,letter-grade recoding of final_score
+attendance_rate,numeric feature,included,pre-registered predictor
+study_hours_per_week,numeric feature,included,pre-registered predictor
+previous_gpa,numeric feature,included,pre-registered predictor
+library_visits_per_month,numeric feature,included,pre-registered predictor
+age,numeric feature,included,pre-registered predictor
+year_of_study,numeric feature,included,pre-registered predictor
+gender,categorical feature,included,pre-registered predictor (dummy-coded in the model)
+programme,categorical feature,included,pre-registered predictor (dummy-coded in the model)
+internet_access,categorical feature,included,pre-registered predictor (dummy-coded in the model)
+part_time_job,categorical feature,included,pre-registered predictor (dummy-coded in the model)
+assignment_score,score component,excluded — leakage,mechanical component of final_score; used only in the leakage demonstration (Meeting 13)
+midterm_score,score component,excluded — leakage,mechanical component of final_score; used only in the leakage demonstration (Meeting 13)
+final_exam_score,score component,excluded — leakage,mechanical component of final_score; used only in the leakage demonstration (Meeting 13)
+coursework_score,score component,excluded — leakage,mechanical component of final_score; used only in the leakage demonstration (Meeting 13)
+course_completed,status,excluded,used to define the analysis subset
+enrolment_date,date,excluded,not an exposure of interest; partly missing

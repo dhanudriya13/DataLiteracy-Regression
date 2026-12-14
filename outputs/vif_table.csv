@@ -1,0 +1,9 @@
+model,term,VIF
+M3,attendance_rate,1.3945137702444734
+M3,study_hours_per_week,1.2571799102554195
+M3,library_visits_per_month,1.2603400126639532
+M3,previous_gpa,1.58939970237687
+M5 final,attendance_rate,1.3873364407738862
+M5 final,log_study,1.2321849031174237
+M5 final,previous_gpa,1.5795832451615175
+M5 final,library_visits_per_month,1.2651512752391632

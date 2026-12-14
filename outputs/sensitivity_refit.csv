@@ -1,0 +1,6 @@
+term,coef_all (n=268),coef_trimmed (n=251),p_all,p_trimmed,R2_all,R2_trimmed
+Intercept,13.682,16.4837,0.0001,0.0,0.544,0.6067
+attendance_rate,0.3389,0.3169,0.0,0.0,,
+study_hours_per_week,0.3579,0.4975,0.0,0.0,,
+library_visits_per_month,0.4538,0.3783,0.0042,0.0082,,
+previous_gpa,6.6654,5.7976,0.0,0.0,,

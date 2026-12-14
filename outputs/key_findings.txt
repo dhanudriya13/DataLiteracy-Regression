@@ -1,0 +1,59 @@
+n modelling sample: 268
+outcome mean: 64.21
+outcome sd: 11.09
+pass rate: 90.30
+M1 simple attendance slope: 0.617
+M1 simple R2: 0.347
+M3 attendance coefficient: 0.339
+M3 R2: 0.544
+M3 adj R2: 0.537
+M4 full R2: 0.556
+M4 full adj R2: 0.532
+circumstances block F: 0.69
+circumstances block p: 0.732
+gpa block F: 32.86
+beta attendance: 0.323
+beta gpa: 0.301
+M3 BP p: 0.0425
+M3 White p: 0.0000
+M5 BP p: 0.1651
+M5 White p: 0.3828
+M5 shapiro p: 0.876
+M5 R2: 0.556
+M5 adj R2: 0.549
+M5 AIC: 1841.4
+M3 AIC: 1848.6
+M5 attendance coef: 0.341
+M5 log_study coef: 3.649
+M5 gpa coef: 6.582
+M5 library coef: 0.425
+max cooks M3: 0.621
+max cooks M5: 0.079
+n influential M3: 17
+train R2 ols: 0.585
+test R2 ols: 0.440
+test RMSE ols: 9.13
+cv RMSE ols: 7.87
+cv RMSE ridge: 7.84
+cv RMSE rf: 7.99
+cv RMSE gb: 8.16
+rf train R2: 0.935
+deep tree train R2: 1.000
+deep tree test R2: 0.077
+baseline accuracy: 0.903
+logit acc t0.5: 0.889
+logit fail recall t0.5: 0.25
+logit fail precision t0.5: 0.40
+logit acc t0.9: 0.864
+logit fail recall t0.9: 0.88
+logit fail precision t0.9: 0.41
+logit flagged t0.9: 17
+test AUC: 0.873
+cv AUC: 0.837
+leak OLS R2: 1.000000
+leak logit acc: 0.963
+leak logit AUC: 0.998
+pc1 variance: 0.535
+kmeans pass rates: [0.72, 0.97, 0.99]
+kmeans final means: [55.48, 63.84, 74.96]
+kmeans sizes: [80, 119, 69]

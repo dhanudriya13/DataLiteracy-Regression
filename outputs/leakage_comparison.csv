@@ -1,0 +1,3 @@
+model,test_accuracy,test_AUC
+Honest logistic (pre-registered features),0.8889,0.8733
+Leaky logistic (+ component marks),0.963,0.9983

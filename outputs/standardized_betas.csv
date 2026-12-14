@@ -1,0 +1,7 @@
+,standardised_beta,interpretation
+attendance_rate,0.3234,marks (in SD units) per 1 SD of the predictor
+previous_gpa,0.3008,marks (in SD units) per 1 SD of the predictor
+study_hours_per_week,0.2264,marks (in SD units) per 1 SD of the predictor
+library_visits_per_month,0.1344,marks (in SD units) per 1 SD of the predictor
+age,-0.0085,marks (in SD units) per 1 SD of the predictor
+year_of_study,0.003,marks (in SD units) per 1 SD of the predictor
